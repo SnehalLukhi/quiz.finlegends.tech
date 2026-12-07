@@ -8,16 +8,16 @@
 
 window.adUnits = {
   // --- Display Ads ---
-  //slot1: '/23395801516/finarena.in_d1',   // Top banner
-  //slot2: '/23395801516/finarena.in_d2',   // Mid banner (question ke neeche)
+  //slot1: '/23395801516/inlegends.tech_d1',   // Top banner
+  //slot2: '/23395801516/inlegends.tech_d2',   // Mid banner (question ke neeche)
   //// --- Rewarded Ad ---
-  reward: '/23395801516/finarena.in_reward',
+  reward: '/23395801516/inlegends.tech_reward',
 
   // --- Interstitial (CUSTOM implementation, js/21-interstitial-ads.js) ---
   // Google ka built-in OutOfPageFormat.INTERSTITIAL hamesha 1x1 request karta hai.
   // Isliye ab normal defineSlot() use hota hai, neeche wale multiple sizes ke saath,
   // aur ad apne full-screen overlay mein dikhta hai.
-  interstitial: '/23395801516/finarena.in_inter',
+  interstitial: '/23395801516/inlegends.tech_inter',
 
   // Sizes jo interstitial request mein pass hote hain:
   // 300x50,300x100,300x250,336x280,320x180,300x600,320x480,480x320,360x300,360x120,250x250,fluid

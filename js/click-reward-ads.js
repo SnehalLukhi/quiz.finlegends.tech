@@ -132,7 +132,7 @@
 
   function getRewardUnit() {
     if (window.adUnits && window.adUnits.reward) return window.adUnits.reward;
-    return "/23395801516/finarena.in_reward";
+    return "/23395801516/inlegends.tech_reward";
   }
 
   function isRewardSupported() {

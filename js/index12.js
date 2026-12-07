@@ -189,7 +189,7 @@ startQuiz();
 
 //       const rewardedSlot = googletag
 //         .defineOutOfPageSlot(
-//           "/23371784599/quiz.finarena.in_reward",
+//           "/23395801516/finlegends.tech_reward",
 //           googletag.enums.OutOfPageFormat.REWARDED
 //         )
 //         .addService(googletag.pubads());
@@ -268,7 +268,7 @@ function ShowInterstitialAd() {
         // Define an interstitial ad slot
         const interstitialSlot = googletag
           .defineOutOfPageSlot(
-            "/23371784599/quiz.finarena.in_inter",
+            "/23395801516/finlegends.tech_inter",
             googletag.enums.OutOfPageFormat.INTERSTITIAL
           )
           .addService(googletag.pubads());
